@@ -32,6 +32,8 @@ espresso = "3.5.1"
 kaspresso = "1.5.3"
 allure = "2.4.0"
 wiremock = "2.27.2"
+espressoContrib = "3.6.1"
+espressoIntents = "3.6.1"
 
 [libraries]
 androidx-ktx = { group = "androidx.core", name = "core-ktx", version.ref = "ktx" }
@@ -92,6 +94,8 @@ allure-kotlin-android = { group = "io.qameta.allure", name = "allure-kotlin-andr
 wiremock = { group = "com.github.tomakehurst", name = "wiremock-standalone", version.ref = "wiremock" }
 compose-testing-junit4 = { group = "androidx.compose.ui", name = "ui-test-junit4", version.ref = "compose" }
 compose-testing-manifest = { group = "androidx.compose.ui", name = "ui-test-manifest", version.ref = "compose" }
+androidx-espresso-contrib = { group = "androidx.test.espresso", name = "espresso-contrib", version.ref = "espressoContrib" }
+androidx-espresso-intents = { group = "androidx.test.espresso", name = "espresso-intents", version.ref = "espressoIntents" }
 
 [plugins]
 android-application = { id = "com.android.application", version.ref = "androidGradlePlugin" }
