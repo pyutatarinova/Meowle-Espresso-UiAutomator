@@ -81,6 +81,8 @@ dependencies {
     implementation(libs.hilt.navigation.compose)
     implementation(libs.androidx.appcompat)
     implementation(libs.material)
+    implementation(libs.androidx.espresso.contrib)
+    implementation(libs.androidx.espresso.intents)
     kapt(libs.hilt.compiler)
     kapt(libs.hilt.compiler.android)
 
